@@ -1,0 +1,16 @@
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\bin\Debug\net8.0\Logistics.Application.deps.json
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\bin\Debug\net8.0\Logistics.Application.dll
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\bin\Debug\net8.0\Logistics.Application.pdb
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\bin\Debug\net8.0\Logistics.Domain.dll
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\bin\Debug\net8.0\Logistics.Domain.pdb
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\obj\Debug\net8.0\Logistics.Application.csproj.AssemblyReference.cache
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\obj\Debug\net8.0\Logistics.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\obj\Debug\net8.0\Logistics.Application.AssemblyInfoInputs.cache
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\obj\Debug\net8.0\Logistics.Application.AssemblyInfo.cs
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\obj\Debug\net8.0\Logistics.Application.csproj.CoreCompileInputs.cache
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\obj\Debug\net8.0\Logistics.Application.sourcelink.json
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\obj\Debug\net8.0\Logistics.Application.csproj.CopyComplete
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\obj\Debug\net8.0\Logistics.Application.dll
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\obj\Debug\net8.0\refint\Logistics.Application.dll
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\obj\Debug\net8.0\Logistics.Application.pdb
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Application\obj\Debug\net8.0\ref\Logistics.Application.dll

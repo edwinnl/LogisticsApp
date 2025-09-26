@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "lizOJCXE9jzlR/h39mrUc8DZGyJxjaCQWfC8uno2agNP9cb4bru610ugldSOxvrnobBmbJUS6QhuLlZs8nVpUQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\claedw01\\source\\repos\\Logistics\\LogisticsApp\\Logistics.Application\\Logistics.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\claedw01\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
+    "C:\\Users\\claedw01\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512"
+  ],
+  "logs": []
+}

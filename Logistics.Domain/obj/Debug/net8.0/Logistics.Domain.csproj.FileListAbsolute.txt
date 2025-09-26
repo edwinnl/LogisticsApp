@@ -1,0 +1,12 @@
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\bin\Debug\net8.0\Logistics.Domain.deps.json
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\bin\Debug\net8.0\Logistics.Domain.dll
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\bin\Debug\net8.0\Logistics.Domain.pdb
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.AssemblyInfoInputs.cache
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.AssemblyInfo.cs
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.csproj.CoreCompileInputs.cache
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.sourcelink.json
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.dll
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\obj\Debug\net8.0\refint\Logistics.Domain.dll
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.pdb
+C:\Users\claedw01\source\repos\Logistics\LogisticsApp\Logistics.Domain\obj\Debug\net8.0\ref\Logistics.Domain.dll
